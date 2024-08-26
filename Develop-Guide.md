@@ -4,7 +4,7 @@
 
 ## Dev Environment Setting
 
-### 프로젝트 폴더 바로 아래에 .env 파일을 만들고 아래 내용을 넣어주세요.
+**프로젝트 폴더 바로 아래에 .env 파일을 만들고 아래 내용을 넣어주세요.**
 ```
 SECRET_KEY=your-secret-key
 ```
